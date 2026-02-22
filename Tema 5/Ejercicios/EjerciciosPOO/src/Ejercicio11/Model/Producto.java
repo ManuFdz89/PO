@@ -12,12 +12,6 @@ public class Producto {
         this.precio = precio;
         this.nombre = nombre;
     }
-
-    public Producto(String nombre, double precio) {
-        this.nombre = nombre;
-        this.precio = precio;
-    }
-
     public Producto() {
     }
 

@@ -33,7 +33,7 @@ public class Carrito {
         this.cantidad.remove(carrito.indexOf(producto));
         carrito.remove(producto);
 
-        System.out.printf("Eliminando %s del carrito...%n", producto.getNombre());
+        System.out.printf("Eliminando %s del carrito...%n%n", producto.getNombre());
         System.out.println("--- CARRITO ACTUALIZADO ---\n");
         mostrarCarrito();
 
