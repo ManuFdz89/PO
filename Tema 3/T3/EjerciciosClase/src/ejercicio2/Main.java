@@ -22,7 +22,7 @@ public class Main {
         String[] palabras = {"datos", "cosas", "lucia", "manta"};
         String palabraSecreta = palabras[(int) (Math.random() * 4)];
         String palabraUsuario;
-        System.out.println("La palabra a adivinar es " + palabraSecreta);
+        //System.out.println("La palabra a adivinar es " + palabraSecreta);
         int intentos = 5;
         // aciertos: 2
         // aprox: 1
